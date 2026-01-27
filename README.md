@@ -77,8 +77,8 @@ As a Senior Developer, my responsibilities include:
 
 ## 📫 Let’s Connect
 
-💼 Upwork: Top Rated Plus Freelance
-📧 **Email:** mandeeptechgiant@gmail.com
-💼 **Freelancer:** Available for long-term & short-term projects 
+💼 **Upwork:** Top Rated Plus Freelancer  
+📧 **Email:** mandeeptechgiant@gmail.com  
+🟢 **Availability:** Open to long-term & short-term freelance projects 
 
 I’m glad you took the time to visit my profile. Feel free to explore my repositories and portfolio to see the projects I’ve worked on.
