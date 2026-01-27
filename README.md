@@ -43,7 +43,7 @@ I take pride in my work, and my clients’ positive feedback reflects my commitm
 ## 🛠️ Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,js,jquery,vue,php,laravel,wordpress,woocommerce,shopify,webflow,codeigniter,mysql,git,github,vscode,figma&perline=10" />
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,jquery,php,mysql,laravel,wordpress,woocommerce,shopify,webflow,nodejs,git,github,vscode,figma&perline=10" />
 </p>
 
 ---
