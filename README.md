@@ -1,84 +1,73 @@
-Hi there 👋  
-I’m **Mandeep Kumar**, a **Senior Web Developer** with **9+ years of professional experience** in building high-quality web applications and custom websites across multiple industries.
+Hello
+My name is Mandeep Kumar. I am a Senior Web Developer who has over 9 years’ experience of delivering quality websites and web apps to many different sectors.
 
-I work full-time as a freelancer and am available during regular business hours. My primary goal is to consistently deliver **reliable, scalable, and high-performance solutions** that help businesses grow.
-
+I am a full time self-employed web developer and am available for business hours. I endeavour to continually provide my clients with robust, scalable and high performing systems to help them to progress.
 ---
 
-## 👨‍💼 Professional Overview
+Professional Summary
 
-I consider myself an expert Web Developer with strong specialization in **PHP, Laravel, and WordPress**. These technologies are at the core of my work, allowing me to create complex, custom-built web applications tailored to client requirements.
+Whilst I would class myself as quite an experienced web developer, I am highly proficient in and regularly use PHP, Laravel and WordPress. These are used to create bespoke web apps for our clients.
 
-I take pride in my work, and my clients’ positive feedback reflects my commitment to quality, performance, and clear communication. **Client satisfaction is always my top priority.**
-
+I am extremely proud by the high level of feedback we continue to receive from our client base. This is a huge endorsement of both the quality of, as well as the performance of our work and also our communication. Client satisfaction is key for me.
 ---
 
-## 💎 Technical Skills & Expertise
+Technical Skills
+Front End:
 
-### 🔹 Frontend Technologies
-- WebFlow  
-- Vue.js  
-- WordPress  
-- Bootstrap  
-- JavaScript  
-- jQuery  
-- AJAX  
-- HTML5  
-- Tailwind CSS  
+WebFlow
+Vue.js
+WordPress
+Bootstrap
+JavaScript
+jQuery
+AJAX
+HTML5
+Tailwind CSS
+Back End:
 
-### 🔹 Backend Technologies
-- PHP  
-- Laravel  
-- WordPress Customization  
-- CodeIgniter  
-- RESTful APIs  
+PHP
+Laravel
+WordPress Customisation
+CodeIgniter
+RESTful APIs
 
-### 🔹 E-commerce Development
-- Shopify  
-- WooCommerce  
-- OpenCart  
-
+E Commerce:
+Shopify
+WooCommerce
+OpenCart
 ---
 
-## 🛠️ Tech Stack
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,jquery,php,mysql,laravel,wordpress,woocommerce,shopify,webflow,nodejs,git,github,vscode,figma&perline=10" />
-</p>
-
+Tech Stack
 ---
 
-## 🎯 Roles & Responsibilities
+Roles and Responsibilities
 
-As a Senior Developer, my responsibilities include:
+As a Senior Developer I am responsible for:
+Developing novel features
+Developing and/or improving a site’s structure so that it is scalable
 
-- Designing and implementing new features and functionality  
-- Establishing and maintaining scalable website architecture  
-- Ensuring high performance, security, and availability  
-- Managing all technical aspects of CMS-based solutions  
-
+Maintaining excellent performance, security and uptime
+Overseeing the technical side of CMS systems
 ---
 
-## ⭐ My Specialties
+My Areas of Expertise
 
-- 100% availability & clear communication  
-- Professional, unique designs with custom development  
-- Strong commitment to meeting project deadlines  
-
+100% availability and good communication skills
+Producing professional, innovative design and bespoke systems
+Adherence to deadlines
 ---
 
-## 🤝 Why Hire Me?
+Why Work With Me?
 
-✓ I genuinely enjoy what I do, and it reflects in my work  
-✓ I strive for originality, creativity, and clean code  
-✓ I focus on long-term value, not just short-term delivery  
-
+I thoroughly enjoy my profession and this comes across in my work.
+I am constantly looking to innovate and produce good quality code.
+I am focused on providing good long term value for my clients.
 ---
 
-## 📫 Let’s Connect
+Let’s Get In Touch
 
-💼 **Upwork:** Top Rated Plus Freelancer  
-📧 **Email:** mandeeptechgiant@gmail.com  
-🟢 **Availability:** Open to long-term & short-term freelance projects 
+Upwork – Top Rated Plus Freelancer
+Email – mandeeptechgiant@gmail.com
+Availability – Long and short term freelance work
 
-I’m glad you took the time to visit my profile. Feel free to explore my repositories and portfolio to see the projects I’ve worked on.
+Thank you for taking the time to view my profile. Feel free to explore my repositories and portfolio to get an insight into my recent work.
