@@ -1,109 +1,98 @@
+![Mandeep Kumar — WordPress & Shopify Developer](github-profile-banner.png)
 
-<div align="left">
+# Hi, I'm Mandeep Kumar
 
-  <h1>Hello</h1>
+### WordPress & Shopify Developer | WooCommerce, Custom Development | API
 
-  <p>
-    My name is Mandeep Kumar. I am a Senior Web Developer who has over 9 years’ experience of delivering quality websites and web apps to many different sectors.
-  </p>
+I'm an independent WordPress and Shopify developer with 10+ years of experience building, customizing, and improving websites and eCommerce stores.
 
-  <p>
-    I am a full time self-employed web developer and am available for business hours. I endeavour to continually provide my clients with robust, scalable and high performing systems to help them to progress.
-  </p>
+I help businesses with new website development, custom functionality, third-party integrations, performance improvements, migrations, and ongoing technical support. My approach is to build reliable, maintainable solutions that fit each project's requirements.
 
-</div>
+## Professional Track Record
 
-<hr>
+| Development Experience | Upwork Status | Upwork Job Success | Completed Upwork Projects |
+| :---: | :---: | :---: | :---: |
+| **10+ Years** | **Top Rated** | **100%** | **50+** |
 
-<h2>Professional Summary</h2>
+## What I Can Help You With
 
-<p>
-  Whilst I would class myself as quite an experienced web developer, I am highly proficient in and regularly use PHP, Laravel and WordPress. These are used to create bespoke web apps for our clients.
-</p>
+### WordPress & WooCommerce
 
-<p>
-  I am extremely proud by the high level of feedback we continue to receive from our client base. This is a huge endorsement of both the quality of, as well as the performance of our work and also our communication. Client satisfaction is key for me.
-</p>
+- Custom WordPress website development and customization
+- WooCommerce store development and customization
+- Elementor website development
+- Custom WordPress themes, plugins, and functionality
+- LearnDash, LMS, and membership websites
+- Troubleshooting, bug fixing, and technical support
 
-<hr>
+### Shopify Development
 
-<h2>Technical Skills</h2>
+- Shopify store development and customization
+- Shopify theme and template development
+- Custom store functionality
+- Store migrations and improvements
+- Shopify app and third-party integrations
 
-<h3>Front End:</h3>
+### Custom Development & API Integration
 
-<p>
-  <img src="https://img.shields.io/badge/WebFlow-4353FF?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D" />
-  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white" />
-  <img src="https://img.shields.io/badge/AJAX-005571?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-</p>
+- Custom PHP development and business functionality
+- REST API development and integration
+- Third-party application and service integrations
+- Website and platform integrations
+- Front-end development using JavaScript, HTML, and CSS
 
-<h3>Back End:</h3>
+### Website Optimization & Maintenance
 
-<p>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/WordPress_Customisation-21759B?style=for-the-badge&logo=wordpress&logoColor=white" />
-  <img src="https://img.shields.io/badge/CodeIgniter-EF4223?style=for-the-badge&logo=codeigniter&logoColor=white" />
-  <img src="https://img.shields.io/badge/RESTful_APIs-009688?style=for-the-badge" />
-</p>
+- Website speed and performance optimization
+- Core Web Vitals improvements
+- Website migration and upgrades
+- Troubleshooting and bug fixing
+- Ongoing website maintenance and technical support
 
-<h3>E Commerce:</h3>
+## Technical Skills
 
-<p>
-  <img src="https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white" />
-  <img src="https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenCart-23A8E0?style=for-the-badge&logo=opencart&logoColor=white" />
-</p>
+| Area | Technologies & Skills |
+| --- | --- |
+| CMS & eCommerce | WordPress, WooCommerce, Shopify |
+| WordPress Development | Elementor, custom themes, plugin development, LearnDash |
+| Shopify Development | Shopify themes, Liquid templates, store customization |
+| Custom Development | PHP, JavaScript, HTML, CSS |
+| Integrations | REST APIs, third-party APIs, application integrations |
+| Optimization & Support | Website performance, migrations, upgrades, maintenance |
 
-<hr>
+## Selected Client Projects
 
-<h2>Tech Stack</h2>
+A selection of WordPress and Shopify projects from my development portfolio. Each repository represents a project showcase.
 
-<hr>
+| Project | Development Focus | Portfolio |
+| --- | --- | --- |
+| Nourish Health Hub | Shopify Development | [View project](https://github.com/mandeepkumar09/nourishhealthhub) |
+| Daily Self Massage | Custom WordPress Development | [View project](https://github.com/mandeepkumar09/dailyselfmassage) |
+| Moving Solutions | WordPress & Elementor | [View project](https://github.com/mandeepkumar09/movingsolutions) |
+| Tiny Hearts | Shopify Development | [View project](https://github.com/mandeepkumar09/tinyhearts) |
+| Apres Surf Maui | Shopify Development | [View project](https://github.com/mandeepkumar09/apressurfmaui) |
+| CRCLE Health | Shopify Development | [View project](https://github.com/mandeepkumar09/crclehealth) |
+| EIQMEN | WordPress LMS Development | [View project](https://github.com/mandeepkumar09/eiqmen) |
 
-<h2>Roles and Responsibilities</h2>
+Client project documentation is intended to showcase relevant development work while respecting client confidentiality and intellectual property.
 
-<p>As a Senior Developer I am responsible for:</p>
+## What You Can Expect Working With Me
 
-<ul>
-  <li>Developing novel features</li>
-  <li>Developing and/or improving a site’s structure so that it is scalable</li>
-  <li>Maintaining excellent performance, security and uptime</li>
-  <li>Overseeing the technical side of CMS systems</li>
-</ul>
+- Clear and consistent communication
+- Careful attention to project requirements
+- Clean, maintainable code
+- Practical solutions rather than unnecessary complexity
+- Reliable delivery and ongoing technical support
+- A long-term approach to client relationships
 
-<hr>
+Whether you need a new website, improvements to an existing store, a custom feature, or integration with an external service, I'm comfortable working on both individual development tasks and long-term projects.
 
-<h2>My Areas of Expertise</h2>
+## Let's Work Together
 
-<ul>
-  <li>100% availability and good communication skills</li>
-  <li>Producing professional, innovative design and bespoke systems</li>
-  <li>Adherence to deadlines</li>
-</ul>
+I'm available for WordPress, WooCommerce, Shopify, and custom development projects, including ongoing maintenance and technical support.
 
-<hr>
+Visit the Upwork profile linked in my GitHub profile to learn more about my experience and discuss your project requirements.
 
-<h2>Why Work With Me?</h2>
-
-<p>
-  I thoroughly enjoy my profession and this comes across in my work.
-  I am constantly looking to innovate and produce good quality code.
-  I am focused on providing good long term value for my clients.
-</p>
-
-<hr>
-
-<h2>Let’s Get In Touch</h2>
-
-<p>
-  <strong>Upwork</strong> – Top Rated Plus Freelancer<br>
-  <strong>Email</strong> – <a href="mailto:mandeeptechgiant@gmail.com">mandeeptechgiant@gmail.com</a><br>
-  <strong>Availability</strong> – Long and short term freelance work
-</p>
+**Best regards,**  
+**Mandeep Kumar**  
+WordPress & Shopify Developer
